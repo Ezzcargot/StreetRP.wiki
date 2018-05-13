@@ -2,7 +2,7 @@ Bienvenue sur le wiki du serveur StreetRP.
 Voici les sections:  
   I. Présentation du serveur/gameplay  
   II. Comment jouer - Tutoriels  
-  1. Gangs
+  1. 
   2. Armes
   3. Drogues
   4. Autres moyens de gagner de l'argent
